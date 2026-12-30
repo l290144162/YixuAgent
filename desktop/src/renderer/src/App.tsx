@@ -20,7 +20,6 @@ import WorkspacePanel from './components/WorkspacePanel'
 import Lightbox from './components/Lightbox'
 import ConfirmDialog from './components/ConfirmDialog'
 import MarkdownEditor from './components/MarkdownEditor'
-import { initUpdateListener } from './store/updateStore'
 import { isChatConfigured, useOnboardingStore } from './store/onboardingStore'
 import OnboardingWizard from './components/OnboardingWizard'
 import AddInstanceDialog from './components/instances/AddInstanceDialog'
@@ -256,9 +255,6 @@ const App: React.FC = () => {
     })
     return off
   }, [navigate])
-
-  // Subscribe to auto-update status from the main process (no-op in dev).
-  useEffect(() => initUpdateListener(), [])
 
   // Handle app-menu / shortcut actions forwarded from the main process.
   useEffect(() => {

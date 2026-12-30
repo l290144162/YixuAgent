@@ -8,8 +8,6 @@ import {
   ScrollText,
   MoreHorizontal,
   Languages,
-  Download,
-  Loader2,
   Globe,
   FileText,
   Store,
@@ -29,8 +27,6 @@ import { useUIStore } from '../store/uiStore'
 import { guardDocEditors } from '../store/docEditorStore'
 import { useTheme } from '../hooks/useTheme'
 import { usePlatform } from '../hooks/usePlatform'
-import { useUpdateStore, hasPendingUpdate, hasAvailableUpdate } from '../store/updateStore'
-import UpdateBanner from '../components/UpdateBanner'
 import Tooltip from '../components/Tooltip'
 import InstanceSwitcher from '../components/instances/InstanceSwitcher'
 import { useInstanceStore } from '../store/instanceStore'
@@ -105,14 +101,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
     void go(itemRoute(item))
   }
 
-  const updateState = useUpdateStore()
-  // Footer dot: hidden once dismissed for this version (user asked for this).
-  const pendingUpdate = hasPendingUpdate(updateState)
-  // Menu "check for update" dot: stays as long as an update actually exists,
-  // even after dismissing the footer badge.
-  const availableUpdate = hasAvailableUpdate(updateState)
-  const checking = updateState.status?.state === 'checking'
-
   const [menuOpen, setMenuOpen] = useState(false)
   const [addThemeOpen, setAddThemeOpen] = useState(false)
   // Local fallback so a version always shows even if the main-process IPC is
@@ -149,39 +137,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
     const next: Lang = getLang() === 'zh' ? 'en' : 'zh'
     setLang(next)
     onLangChange()
-  }
-
-  // Track a user-initiated check so we can show "up to date" feedback in the
-  // menu when the result comes back as not-available (the auto poll stays
-  // silent). Cleared shortly after, and whenever the menu closes.
-  const [checkedManually, setCheckedManually] = useState(false)
-  const updateStatusState = updateState.status?.state
-
-  useEffect(() => {
-    if (!checkedManually) return
-    if (updateStatusState === 'not-available') {
-      const id = setTimeout(() => setCheckedManually(false), 4000)
-      return () => clearTimeout(id)
-    }
-    // A pending update opens its own panel; no need for the inline hint.
-    if (updateStatusState === 'available' || updateStatusState === 'downloaded') {
-      setCheckedManually(false)
-    }
-    return
-  }, [checkedManually, updateStatusState])
-
-  useEffect(() => {
-    if (!menuOpen) setCheckedManually(false)
-  }, [menuOpen])
-
-  const checkUpdate = () => {
-    setCheckedManually(true)
-    // If an update is already known, recheck() re-opens its panel, so close the
-    // menu to reveal it. Otherwise keep the menu OPEN: the "up to date" result
-    // shows inline as the menu label — closing it (which resets checkedManually)
-    // is exactly what made the box flash and never show "up to date".
-    if (availableUpdate) setMenuOpen(false)
-    updateState.recheck()
   }
 
   return (
@@ -275,11 +230,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
         ))}
       </nav>
 
-      {/* Update banner floats above the footer when a new version is pending */}
-      <div className="relative">
-        {!collapsed && <UpdateBanner />}
-      </div>
-
       {/* Footer actions: a single "more" entry (with version + update dot) that
           opens an upward popover, plus the always-visible collapse toggle. An
           optional '@product' slot sits on the left (e.g. an account avatar),
@@ -288,9 +238,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
         {menuOpen && (
           <FooterMenu
             theme={theme}
-            checking={checking}
-            pendingUpdate={availableUpdate}
-            upToDate={checkedManually && updateStatusState === 'not-available' && !availableUpdate}
             onLogs={() => {
               setMenuOpen(false)
               void go('/logs')
@@ -309,7 +256,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
               setAddThemeOpen(true)
             }}
             onLanguage={toggleLanguage}
-            onCheckUpdate={checkUpdate}
             onOpenLink={(url) => {
               setMenuOpen(false)
               openExternal(url)
@@ -338,9 +284,6 @@ const NavRail: React.FC<NavRailProps> = ({ onLangChange }) => {
                   <span className="text-[12px] truncate">{`v${version}`}</span>
                 )}
                 <MoreHorizontal size={17} className="flex-shrink-0" />
-                {pendingUpdate && (
-                  <span className="absolute top-1 right-1 h-2 w-2 rounded-full bg-danger" />
-                )}
               </button>
             )
           )}
@@ -409,9 +352,6 @@ const FooterBtn: React.FC<{
 // entry so new items can be added here without cluttering the rail.
 const FooterMenu: React.FC<{
   theme: string
-  checking: boolean
-  pendingUpdate: boolean
-  upToDate: boolean
   themeId: string
   themes: Theme[]
   onThemeId: (id: string) => void
@@ -421,14 +361,8 @@ const FooterMenu: React.FC<{
   onEditMenu: () => void
   onTheme: () => void
   onLanguage: () => void
-  onCheckUpdate: () => void
   onOpenLink: (url: string) => void
-}> = ({ theme, checking, pendingUpdate, upToDate, themeId, themes, onThemeId, onThemesOpen, onAddTheme, onLogs, onEditMenu, onTheme, onLanguage, onCheckUpdate, onOpenLink }) => {
-  const updateLabel = checking
-    ? t('update_checking')
-    : upToDate
-      ? t('update_latest')
-      : t('update_check')
+}> = ({ theme, themeId, themes, onThemeId, onThemesOpen, onAddTheme, onLogs, onEditMenu, onTheme, onLanguage, onOpenLink }) => {
   return (
   <div className="absolute bottom-full left-2 right-2 mb-2 z-50 rounded-lg border border-default bg-elevated shadow-lg py-1">
     {/* External destinations (skill hub, docs, website, feedback). An
@@ -447,14 +381,7 @@ const FooterMenu: React.FC<{
       </>
     )}
 
-    {/* App actions below: update, theme, language, menu, logs */}
-    <MenuItem
-      icon={checking ? <Loader2 size={16} className="animate-spin" /> : <Download size={16} />}
-      label={updateLabel}
-      onClick={onCheckUpdate}
-      dot={pendingUpdate}
-      disabled={checking || upToDate}
-    />
+    {/* App actions below: theme, language, menu, logs */}
     <MenuItem
       icon={theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
       label={theme === 'dark' ? t('menu_theme_light') : t('menu_theme_dark')}

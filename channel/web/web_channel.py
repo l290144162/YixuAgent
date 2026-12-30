@@ -97,7 +97,7 @@ from channel.web.api.themes import (  # noqa: F401
     ThemeAssetHandler, ThemeImportHandler, ThemesHandler,
 )
 from channel.web.api.update import (  # noqa: F401
-    UpdateCheckHandler, UpdateStartHandler, UpdateStatusHandler, VersionHandler,
+    VersionHandler,
 )
 from channel.web.api.voice_live import (  # noqa: F401
     VoiceLiveAudioHandler, VoiceLiveHandler,
@@ -249,9 +249,6 @@ URLS = (
     '/api/logs/reveal', 'LogsRevealHandler',
     '/api/logs', 'LogsHandler',
     '/api/version', 'VersionHandler',
-    '/api/update/check', 'UpdateCheckHandler',
-    '/api/update/start', 'UpdateStartHandler',
-    '/api/update/status', 'UpdateStatusHandler',
     '/mcp/oauth/callback', 'McpOAuthCallbackHandler',
     '/assets/(.*)', 'AssetsHandler',
     # Views inside the single-page console. Each serves the same shell;

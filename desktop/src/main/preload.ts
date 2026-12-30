@@ -114,19 +114,6 @@ contextBridge.exposeInMainWorld('electronAPI', {
       body: string
     }>,
 
-  // Auto-update: trigger checks/download/install and subscribe to status. The
-  // optional lang routes installer downloads to the China CDN mirror (zh) or R2.
-  checkForUpdate: (lang?: string) => ipcRenderer.invoke('update-check', lang),
-  downloadUpdate: (lang?: string) => ipcRenderer.invoke('update-download', lang),
-  installUpdate: () => ipcRenderer.invoke('update-install'),
-  // Extra query parameters for the update feed URL; pass {} to clear.
-  setUpdateFeedQuery: (params: Record<string, string>) => ipcRenderer.invoke('update-feed-query', params),
-  onUpdateStatus: (callback: (status: unknown) => void) => {
-    const handler = (_event: unknown, status: unknown) => callback(status)
-    ipcRenderer.on('update-status', handler)
-    return () => ipcRenderer.removeListener('update-status', handler)
-  },
-
   setAppIcon: (iconUrl: string, icoUrl?: string) =>
     ipcRenderer.invoke('set-app-icon', iconUrl, icoUrl) as Promise<boolean>,
   setAppTitle: (title: string) => ipcRenderer.invoke('set-app-title', title) as Promise<boolean>,

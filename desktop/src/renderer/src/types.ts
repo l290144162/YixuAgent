@@ -68,14 +68,6 @@ export interface ElectronAPI {
     headers?: Record<string, string>
     body?: string
   }) => Promise<{ ok: boolean; status: number; headers: Record<string, string>; body: string }>
-  // Auto-update. lang (e.g. "zh") routes installer downloads to the China CDN.
-  checkForUpdate?: (lang?: string) => Promise<void>
-  downloadUpdate?: (lang?: string) => Promise<void>
-  installUpdate?: () => Promise<void>
-  // Extra query parameters appended to the update feed URL; {} clears them.
-  // Unused by the standard build.
-  setUpdateFeedQuery?: (params: Record<string, string>) => Promise<void>
-  onUpdateStatus?: (callback: (status: UpdateStatus) => void) => () => void
   // Override the window/Dock/taskbar icon and title at runtime (cached across
   // launches). Used by product extensions; unused by the standard build.
   setAppIcon?: (iconUrl: string, icoUrl?: string) => Promise<boolean>
@@ -99,17 +91,6 @@ export interface ElectronAPI {
   // OS UI language (e.g. "zh-CN"); used to default the language on first run.
   systemLocale?: string
 }
-
-// Mirrors UpdateStatus in src/main/updater.ts.
-export type UpdateStatus =
-  | { state: 'checking' }
-  // userInitiated: true when the check came from an explicit "check for update"
-  // click; drives whether a dismissed version re-opens the panel (see store).
-  | { state: 'available'; version: string; notes?: string; userInitiated?: boolean }
-  | { state: 'not-available' }
-  | { state: 'downloading'; percent: number }
-  | { state: 'downloaded'; version: string }
-  | { state: 'error'; message: string }
 
 /** Why the backend failed. Mirrors BackendErrorCode in main/python-manager.ts. */
 export type BackendErrorCode =
