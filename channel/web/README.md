@@ -311,7 +311,7 @@ auth), see `tests/test_web_console_routing.py`.
 | `core/nav.js` | `navigateTo` view switching and each view's lazy-load hook |
 | `core/menu.js` | The sidebar drawn from the default or saved menu (a group header's pencil opens the editor), and the custom pages it opens |
 | `core/router.js` | Address-bar routing: parsing and writing `/view/tab`, Back/Forward; see above |
-| `core/instances.js` | Other CowAgent devices this browser can switch to: the device switcher at the top of the sidebar (hideable from the menu editor, never while a remote device is in use), the connect dialog with its failure diagnosis, the problem overlay. A remote device is reached through the `static/instance-sw.js` worker, which forwards backend calls with that device's token only after its discovery id matches the one stored at pairing; `instanceUrl()` / `instanceOrigin()` give the address for links and iframes |
+| `core/instances.js` | Other YixuAgent devices this browser can switch to: the device switcher at the top of the sidebar (hideable from the menu editor, never while a remote device is in use), the connect dialog with its failure diagnosis, the problem overlay. A remote device is reached through the `static/instance-sw.js` worker, which forwards backend calls with that device's token only after its discovery id matches the one stored at pairing; `instanceUrl()` / `instanceOrigin()` give the address for links and iframes |
 | `core/auth.js` | Login screen, logout, the 401 interceptor on `fetch`, the auth gate for background pollers. **Loads last, see below** |
 
 ### chat/ -- the chat view
@@ -333,7 +333,7 @@ auth), see `tests/test_web_console_routing.py`.
 | `chat/render.js` | Message DOM: user/bot bubbles, steps, voice pills, history rendering |
 | `chat/timeline.js` | Message navigator: header button listing the conversation's questions, click one to jump to it |
 | `chat/new-chat.js` | New conversation and multi-agent conversation |
-| `chat/model-setup.js` | First-run guide over the chat area while no chat model is set up: the CowAgent model service or another provider's key and model, then the optional assistant profile; once skipped, a note above the composer |
+| `chat/model-setup.js` | First-run guide over the chat area while no chat model is set up: the YixuAgent model service or another provider's key and model, then the optional assistant profile; once skipped, a note above the composer |
 | `chat/session-status.js` | Per-session composer drafts, unread tracking, and the running / unread / draft status on session rows |
 
 ### views/ -- the management pages
@@ -345,7 +345,7 @@ auth), see `tests/test_web_console_routing.py`.
 | `views/config.js` | Basic settings tab |
 | `views/models.js` | Models tab: vendors, capability cards, fallback chain, model catalog |
 | `views/models-custom-provider.js` | Add/edit dialog for custom OpenAI-compatible providers |
-| `views/models-cowagent-signin.js` | CowAgent model service sign-in (site, browser approval), used by the first-run guide and the vendor dialog |
+| `views/models-cowagent-signin.js` | YixuAgent model service sign-in (site, browser approval), used by the first-run guide and the vendor dialog |
 | `views/channels.js` | Channel list, binding and configuration |
 | `views/channels-weixin.js` | WeChat QR login |
 | `views/channels-wecom.js` | WeCom bot QR authorisation |

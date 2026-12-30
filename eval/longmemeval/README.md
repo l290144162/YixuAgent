@@ -5,7 +5,7 @@
 abstention questions are dropped, which leaves 470.
 
 `recall.py` writes each question's sessions into dated daily memory files (shifted
-by whole days so the question date is today), builds CowAgent's `MemoryManager`
+by whole days so the question date is today), builds YixuAgent's `MemoryManager`
 with its default configuration over them, and searches once with the question.
 Sessions are ranked by their best chunk, and a question is a hit@k when any of
 the top-k sessions is an evidence session. This is LongMemEval's session-level

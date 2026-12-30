@@ -1,9 +1,9 @@
 {
-  "name": "cowagent-desktop",
+  "name": "yixuagent-desktop",
   "version": "2.3.2",
-  "description": "CowAgent Desktop Client - AI Agent on your desktop",
+  "description": "YixuAgent Desktop Client - AI Agent on your desktop",
   "main": "dist/main/index.js",
-  "author": "CowAgent",
+  "author": "YixuAgent",
   "license": "MIT",
   "scripts": {
     "dev": "npm run build && electron .",
@@ -46,8 +46,8 @@
     "vite": "^6.0.3"
   },
   "build": {
-    "appId": "com.cowagent.desktop",
-    "productName": "CowAgent",
+    "appId": "com.yixuagent.desktop",
+    "productName": "YixuAgent",
     "directories": {
       "output": "release"
     },

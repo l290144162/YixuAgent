@@ -1,7 +1,7 @@
 # Deep Dream: core memory over time
 
 Both scripts replay conversations day by day into two core-memory strategies. One
-is CowAgent's real `MemoryFlushManager.deep_dream`, run once per day. The other
+is YixuAgent's real `MemoryFlushManager.deep_dream`, run once per day. The other
 skips consolidation: the same model (gpt-4.1-mini) extracts each day's long-term
 facts and appends them. Deep Dream runs with its English prompts.
 

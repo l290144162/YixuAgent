@@ -1,6 +1,6 @@
-# Contributing to CowAgent
+# Contributing to YixuAgent
 
-Thanks for taking the time to contribute! 🎉 CowAgent is built by a global
+Thanks for taking the time to contribute! 🎉 YixuAgent is built by a global
 community, and contributions of all sizes are welcome — from typo fixes to new
 features.
 
@@ -49,7 +49,7 @@ guide. In short:
 
 ```bash
 git clone https://github.com/zhayujie/CowAgent.git
-cd CowAgent
+cd YixuAgent
 pip install -r requirements.txt
 pip install -e .
 cow start
@@ -57,5 +57,5 @@ cow start
 
 ## Code of conduct
 
-Be respectful and constructive. We want CowAgent to be a welcoming place for
+Be respectful and constructive. We want YixuAgent to be a welcoming place for
 everyone.

@@ -5,7 +5,7 @@ conversations (19–32 sessions each, spread over months) with 1540 questions in
 categories 1–4. The adversarial category 5 is excluded, as in Mem0's protocol.
 
 This is the agent itself, not a retrieval pipeline. `run.py` starts a real
-CowAgent with an empty workspace for each conversation (`worker.py`). It runs in
+YixuAgent with an empty workspace for each conversation (`worker.py`). It runs in
 two phases:
 
 1. **Ingest.** Each session is sent as one message: `Remember to your memory, [group chat conversation: <date>]` followed by `Speaker: text` lines. The agent decides what to write. After each session the nightly job runs, as it does in the product: a daily summary, then Deep Dream.

@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="CowAgent" width="420" /></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="YixuAgent" width="420" /></p>
 
 <p align="center">
   <a href="https://github.com/zhayujie/CowAgent/releases/latest"><img src="https://img.shields.io/github/v/release/zhayujie/CowAgent?cacheSeconds=3600" alt="Latest release" /></a>
@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FCowAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FYixuAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </p>
 
 <p align="center">
   [<a href="../../README.md">English</a>] | [<a href="../zh/README.md">中文</a>] | [<a href="../zh/README-Hant.md">繁體中文</a>] | [日本語]
 </p>
 
-**CowAgent** は、あなた専用のオープンソース AI エージェントです。PC、スマートフォン、サーバー上で動作し、ツール・Skill・MCP を使ってタスクを自ら計画・完了し、長期記憶、ナレッジベース、自己進化によって記憶と知識を蓄積します。データはローカルに保存され、複数デバイス間で同期されます。オープンで拡張可能な Agent Harness でもあります。
+**YixuAgent** は、あなた専用のオープンソース AI エージェントです。PC、スマートフォン、サーバー上で動作し、ツール・Skill・MCP を使ってタスクを自ら計画・完了し、長期記憶、ナレッジベース、自己進化によって記憶と知識を蓄積します。データはローカルに保存され、複数デバイス間で同期されます。オープンで拡張可能な Agent Harness でもあります。
 
-CowAgent はマルチモデル・マルチチャネル・マルチエージェントに対応し、軽量で拡張性に優れています。主要な LLM プロバイダーを組み込み、Web、デスクトップ／モバイルアプリ、主要な IM プラットフォームから 24 時間 365 日利用できます。
+YixuAgent はマルチモデル・マルチチャネル・マルチエージェントに対応し、軽量で拡張性に優れています。主要な LLM プロバイダーを組み込み、Web、デスクトップ／モバイルアプリ、主要な IM プラットフォームから 24 時間 365 日利用できます。
 
 <p align="center">
   <a href="https://cowagent.ai/?utm_source=github">🌐 ウェブサイト</a> &nbsp;·&nbsp;
@@ -27,7 +27,7 @@ CowAgent はマルチモデル・マルチチャネル・マルチエージェ�
   <a href="https://docs.cowagent.ai/ja/guide">🚀 クイックスタート</a> &nbsp;·&nbsp;
   <a href="https://skills.cowagent.ai/">🧩 Skill Hub</a> &nbsp;·&nbsp;
   <a href="https://cowagent.ai/download/">💻 ダウンロード</a> &nbsp;·&nbsp;
-  <a href="https://link-ai.tech/cowagent/create?utm_source=cowagent&utm_medium=readme&utm_campaign=nav">☁️ オンラインで試す</a>
+  <a href="https://link-ai.tech/cowagent/create?utm_source=yixuagent&utm_medium=readme&utm_campaign=nav">☁️ オンラインで試す</a>
 </p>
 
 <br/>
@@ -64,9 +64,9 @@ CowAgent はマルチモデル・マルチチャネル・マルチエージェ�
 
 ## 🏗️ アーキテクチャ
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/en/architecture.jpg" alt="CowAgent Architecture" width="750"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/en/architecture.jpg" alt="YixuAgent Architecture" width="750"/>
 
-CowAgent は完全な **Agent Harness** です：メッセージは各種**チャネル**から流入し、**Agent Core** が記憶・知識・利用可能なツール／Skill を組み合わせてタスクを計画・判断、**モデル**が応答を生成し、結果は元のチャネルに返されます。各レイヤーは疎結合で、独立して拡張可能です。
+YixuAgent は完全な **Agent Harness** です：メッセージは各種**チャネル**から流入し、**Agent Core** が記憶・知識・利用可能なツール／Skill を組み合わせてタスクを計画・判断、**モデル**が応答を生成し、結果は元のチャネルに返されます。各レイヤーは疎結合で、独立して拡張可能です。
 
 詳細は [アーキテクチャ](https://docs.cowagent.ai/ja/intro/architecture) を参照してください。
 
@@ -74,7 +74,7 @@ CowAgent は完全な **Agent Harness** です：メッセージは各種**チ�
 
 ## 🚀 クイックスタート
 
-CowAgent はソースインストール、デスクトップクライアント、モバイルアプリ、CowAgent Cloud の 4 つの方法で利用できます。違いは [利用方法を選ぶ](https://docs.cowagent.ai/ja/guide) を参照してください。
+YixuAgent はソースインストール、デスクトップクライアント、モバイルアプリ、YixuAgent Cloud の 4 つの方法で利用できます。違いは [利用方法を選ぶ](https://docs.cowagent.ai/ja/guide) を参照してください。
 
 ### ソースインストール
 
@@ -118,15 +118,15 @@ cow pair                           # ペアリングコードを生成し、ス�
 
 ### デスクトップクライアント
 
-💻 **[CowAgent デスクトップクライアント](https://cowagent.ai/download/)**（macOS / Windows）はバックエンドを内蔵し、ダウンロードしてすぐに使えます。詳しくは [デスクトップクライアント](https://docs.cowagent.ai/ja/guide/desktop) を参照してください。
+💻 **[YixuAgent デスクトップクライアント](https://cowagent.ai/download/)**（macOS / Windows）はバックエンドを内蔵し、ダウンロードしてすぐに使えます。詳しくは [デスクトップクライアント](https://docs.cowagent.ai/ja/guide/desktop) を参照してください。
 
 ### モバイルアプリ
 
-📱 **[CowAgent アプリをダウンロード](https://cowagent.ai/download/#mobile)**（iOS / Android / HarmonyOS、公開ベータ版）。スマートフォン上で直接実行するほか、QR コードで PC やサーバーに接続できます。詳しくは [モバイルアプリ](https://docs.cowagent.ai/ja/guide/mobile) を参照してください。
+📱 **[YixuAgent アプリをダウンロード](https://cowagent.ai/download/#mobile)**（iOS / Android / HarmonyOS、公開ベータ版）。スマートフォン上で直接実行するほか、QR コードで PC やサーバーに接続できます。詳しくは [モバイルアプリ](https://docs.cowagent.ai/ja/guide/mobile) を参照してください。
 
-### CowAgent Cloud
+### YixuAgent Cloud
 
-☁️ デプロイせずに使いたい場合は、**[クラウドコンソールを開く](https://cloud.cowagent.ai/?utm_source=github)** から専用インスタンスを作成できます。モデルを内蔵し、24 時間 365 日オンラインです。詳しくは [CowAgent Cloud](https://docs.cowagent.ai/ja/guide/cloud) を参照してください。
+☁️ デプロイせずに使いたい場合は、**[クラウドコンソールを開く](https://cloud.cowagent.ai/?utm_source=github)** から専用インスタンスを作成できます。モデルを内蔵し、24 時間 365 日オンラインです。詳しくは [YixuAgent Cloud](https://docs.cowagent.ai/ja/guide/cloud) を参照してください。
 
 <br/>
 
@@ -134,7 +134,7 @@ cow pair                           # ペアリングコードを生成し、ス�
 
 複数の Agent でチームを編成できます。各メンバーは独自の記憶・能力・知識・ワークスペースを持ち、それぞれの領域に集中することも、同一の会話で協働して複雑なタスクを解決することもできます。マルチエージェントチームは Web 端、デスクトップクライアント、IM チャネル接続で利用できます。
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/agent-team-overview.png" alt="CowAgent Multi-Agent Team" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/agent-team-overview.png" alt="YixuAgent Multi-Agent Team" width="800"/>
 
 > 詳しくは [Agent チーム](https://docs.cowagent.ai/ja/multi-agent/team) を参照してください。
 
@@ -142,7 +142,7 @@ cow pair                           # ペアリングコードを生成し、ス�
 
 ## 🤖 モデル
 
-CowAgent は主要な LLM プロバイダーすべてに対応しています。**チャット、画像認識、画像生成、ASR/TTS、埋め込み（Embedding）** の各機能はそれぞれ別のベンダーで設定可能です。
+YixuAgent は主要な LLM プロバイダーすべてに対応しています。**チャット、画像認識、画像生成、ASR/TTS、埋め込み（Embedding）** の各機能はそれぞれ別のベンダーで設定可能です。
 
 | プロバイダー | 代表的なモデル | チャット | 画像認識 | 画像生成 | ASR | TTS | Embedding |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -185,7 +185,7 @@ CowAgent は主要な LLM プロバイダーすべてに対応しています。
 
 > Feishu と WeCom Bot は **Web コンソール内で QR コードをスキャンするだけで接続**できます — パブリック IP は不要です。詳細は [チャネル概要](https://docs.cowagent.ai/ja/channels/index) を参照してください。
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/web-console-chat.png" alt="CowAgent Web Console" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/web-console-chat.png" alt="YixuAgent Web Console" width="800"/>
 
 *Web コンソールはデフォルトのチャネルであると同時に、Agent の設定・管理を統一的に行う場でもあります。*
 
@@ -246,7 +246,7 @@ CowAgent は主要な LLM プロバイダーすべてに対応しています。
 
 > **2026.12.16:** [v2.3.1](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) — バックグラウンドタスクと承認、パソコンとスマートフォンの自動操作、データのバージョン管理とデバイス間同期、外部 Agent の接続、チャネルのゲスト管理、ツール・モデル・セキュリティの改善。
 
-> **2026.11.25:** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — モバイルアプリの公開（iOS / Android / HarmonyOS、公開ベータ版）、デバイス管理と複数デバイスの接続、CowAgent モデルサービスと Codex サブスクリプションへの対応、ツール・チャネル・セキュリティの改善。
+> **2026.11.25:** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — モバイルアプリの公開（iOS / Android / HarmonyOS、公開ベータ版）、デバイス管理と複数デバイスの接続、YixuAgent モデルサービスと Codex サブスクリプションへの対応、ツール・チャネル・セキュリティの改善。
 
 > **2026.10.30:** [v2.2.2](https://github.com/zhayujie/CowAgent/releases/tag/2.2.2) — ゲストページ（独立ページとウィンドウ埋め込み）の追加、カスタムテーマ対応、メインモデルのネイティブマルチモーダル入力、新モデルの追加、ツール・チャネル・セキュリティの改善。
 
@@ -292,7 +292,7 @@ GitHub で [Issue を報告](https://github.com/zhayujie/CowAgent/issues) した
 
 ## 🔗 関連プロジェクト
 
-- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — AI エージェント向けのオープン Skill マーケットプレイス；CowAgent、OpenClaw、Claude Code などに対応
+- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — AI エージェント向けのオープン Skill マーケットプレイス；YixuAgent、OpenClaw、Claude Code などに対応
 - **[bot-on-anything](https://github.com/zhayujie/bot-on-anything)** — 軽量な LLM アプリケーションフレームワーク；Slack、Telegram、Discord、Gmail などに対応
 - **[AgentMesh](https://github.com/MinimalFuture/AgentMesh)** — チーム協調による複雑な問題解決のためのオープンソースのマルチエージェントフレームワーク
 
@@ -300,10 +300,10 @@ GitHub で [Issue を報告](https://github.com/zhayujie/CowAgent/issues) した
 
 ## 🏢 エンタープライズサービス
 
-[**LinkAI**](https://link-ai.tech/?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise) は企業や開発者向けのワンストップ AI Agent プラットフォームで、CowAgent にマネージドホスティングとエンタープライズグレードのサポートを提供します：
+[**LinkAI**](https://link-ai.tech/?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise) は企業や開発者向けのワンストップ AI Agent プラットフォームで、YixuAgent にマネージドホスティングとエンタープライズグレードのサポートを提供します：
 
-- **🚀 デプロイ不要のホスト型ランタイム** — [CowAgent オンラインアシスタント](https://link-ai.tech/cowagent/create?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise) を 1 分以内に起動、サーバー不要
-- **🧠 Agent インフラ** — 主要 LLM・ナレッジベース・データベース・Skill・ワークフローへの統一アクセス。CowAgent の機能を拡張する、すぐに使えるビルディングブロック
+- **🚀 デプロイ不要のホスト型ランタイム** — [YixuAgent オンラインアシスタント](https://link-ai.tech/cowagent/create?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise) を 1 分以内に起動、サーバー不要
+- **🧠 Agent インフラ** — 主要 LLM・ナレッジベース・データベース・Skill・ワークフローへの統一アクセス。YixuAgent の機能を拡張する、すぐに使えるビルディングブロック
 - **🏢 チーム & エンタープライズ機能** — ワークスペース、ロールベースのアクセス制御、監査ログ、本番運用向けプライベートデプロイ
 
 エンタープライズに関するお問い合わせ：**sales@simple-future.tech** または [QR コードをスキャン](https://cdn.link-ai.tech/contact/customer-support.png) して WeChat でお問い合わせください。
@@ -326,10 +326,10 @@ GitHub で [Issue を報告](https://github.com/zhayujie/CowAgent/issues) した
 
 1. 本プロジェクトは [MIT License](../../LICENSE) に基づき、技術研究と学習を目的としています。利用者は所在地の法令・規制を遵守する必要があり、本プロジェクトの利用に起因するいかなる結果についてもメンテナーは責任を負いません。
 2. **コストと安全性：** Agent モードは通常のチャットよりトークン消費が大幅に多いため、品質とコストのバランスを考慮してモデルを選択してください。Agent はローカル OS にアクセスできるため、信頼できる環境にのみデプロイしてください。
-3. CowAgent は純粋なオープンソースプロジェクトであり、暗号通貨の発行・参加・承認は一切行いません。
+3. YixuAgent は純粋なオープンソースプロジェクトであり、暗号通貨の発行・参加・承認は一切行いません。
 
 <br/>
 
 ## 📌 プロジェクト改名のお知らせ
 
-本プロジェクトは旧名 `chatgpt-on-wechat` から、2026.04.13 に **CowAgent** へ正式に改名されました。元の GitHub URL は自動的にリダイレクトされます。既存ユーザーは `git remote set-url origin https://github.com/zhayujie/CowAgent.git` でローカルのリモートを更新できます。
+本プロジェクトは旧名 `chatgpt-on-wechat` から、2026.04.13 に **YixuAgent** へ正式に改名されました。元の GitHub URL は自動的にリダイレクトされます。既存ユーザーは `git remote set-url origin https://github.com/zhayujie/CowAgent.git` でローカルのリモートを更新できます。

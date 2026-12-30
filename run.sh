@@ -2,7 +2,7 @@
 set -e
 
 # ============================
-# CowAgent Management Script
+# YixuAgent Management Script
 # ============================
 
 # ANSI colors
@@ -422,7 +422,7 @@ check_python_version() {
 
 # Clone project
 clone_project() {
-    echo -e "${GREEN}🔍 Cloning CowAgent project...${NC}"
+    echo -e "${GREEN}🔍 Cloning YixuAgent project...${NC}"
 
     if [ -d "CowAgent" ]; then
         # An existing directory is automatically backed up (no prompt) so the
@@ -1012,7 +1012,7 @@ with open(e('CONFIG_FILE'), 'w') as f:
 # Start project
 start_project() {
     echo ""
-    echo -e "${GREEN}${EMOJI_ROCKET} Starting CowAgent...${NC}"
+    echo -e "${GREEN}${EMOJI_ROCKET} Starting YixuAgent...${NC}"
     sleep 1
 
     local USE_COW=false
@@ -1032,10 +1032,10 @@ start_project() {
 
         if [[ "$OS_TYPE" == "Linux" ]]; then
             nohup setsid $PYTHON_CMD "${BASE_DIR}/app.py" > "$(data_dir)/nohup.out" 2>&1 &
-            echo -e "${GREEN}${EMOJI_COW} CowAgent started on Linux (using $PYTHON_CMD)${NC}"
+            echo -e "${GREEN}${EMOJI_COW} YixuAgent started on Linux (using $PYTHON_CMD)${NC}"
         elif [[ "$OS_TYPE" == "Darwin" ]]; then
             nohup $PYTHON_CMD "${BASE_DIR}/app.py" > "$(data_dir)/nohup.out" 2>&1 &
-            echo -e "${GREEN}${EMOJI_COW} CowAgent started on macOS (using $PYTHON_CMD)${NC}"
+            echo -e "${GREEN}${EMOJI_COW} YixuAgent started on macOS (using $PYTHON_CMD)${NC}"
         else
             echo -e "${RED}❌ Unsupported OS: ${OS_TYPE}${NC}"
             exit 1
@@ -1045,7 +1045,7 @@ start_project() {
     sleep 2
     echo ""
     echo -e "${CYAN}${BOLD}=========================================${NC}"
-    echo -e "${GREEN}${EMOJI_CHECK} $(t "CowAgent 已在后台运行" "CowAgent is now running in background")!${NC}"
+    echo -e "${GREEN}${EMOJI_CHECK} $(t "YixuAgent 已在后台运行" "YixuAgent is now running in background")!${NC}"
     echo -e "${GREEN}${EMOJI_CHECK} $(t "关闭终端后进程仍会继续运行" "Process will continue after closing terminal").${NC}"
     echo -e "${CYAN}$ACCESS_INFO${NC}"
 
@@ -1089,7 +1089,7 @@ start_project() {
 # Show usage
 show_usage() {
     echo -e "${CYAN}${BOLD}=========================================${NC}"
-    echo -e "${CYAN}${BOLD}   ${EMOJI_COW} CowAgent Management Script${NC}"
+    echo -e "${CYAN}${BOLD}   ${EMOJI_COW} YixuAgent Management Script${NC}"
     echo -e "${CYAN}${BOLD}=========================================${NC}"
     echo ""
     echo -e "${YELLOW}$(t "用法" "Usage"):${NC}"
@@ -1148,7 +1148,7 @@ cmd_start() {
         cow start
     else
         if is_running; then
-            echo -e "${YELLOW}${EMOJI_WARN} $(t "CowAgent 已在运行中" "CowAgent is already running") (PID: $(get_pid))${NC}"
+            echo -e "${YELLOW}${EMOJI_WARN} $(t "YixuAgent 已在运行中" "YixuAgent is already running") (PID: $(get_pid))${NC}"
             echo -e "${YELLOW}$(t "使用 './run.sh restart' 重启" "Use './run.sh restart' to restart")${NC}"
             return
         fi
@@ -1166,10 +1166,10 @@ cmd_stop() {
         cd "${BASE_DIR}"
         cow stop
     else
-        echo -e "${GREEN}${EMOJI_STOP} $(t "正在停止 CowAgent" "Stopping CowAgent")...${NC}"
+        echo -e "${GREEN}${EMOJI_STOP} $(t "正在停止 YixuAgent" "Stopping YixuAgent")...${NC}"
 
         if ! is_running; then
-            echo -e "${YELLOW}${EMOJI_WARN} $(t "CowAgent 未在运行" "CowAgent is not running")${NC}"
+            echo -e "${YELLOW}${EMOJI_WARN} $(t "YixuAgent 未在运行" "YixuAgent is not running")${NC}"
             return 0
         fi
 
@@ -1189,7 +1189,7 @@ cmd_stop() {
             kill -9 ${pid} 2>/dev/null || true
         fi
 
-        echo -e "${GREEN}${EMOJI_CHECK} $(t "CowAgent 已停止" "CowAgent stopped")${NC}"
+        echo -e "${GREEN}${EMOJI_CHECK} $(t "YixuAgent 已停止" "YixuAgent stopped")${NC}"
     fi
 }
 
@@ -1212,7 +1212,7 @@ cmd_status() {
         cow status
     else
         echo -e "${CYAN}${BOLD}=========================================${NC}"
-        echo -e "${CYAN}${BOLD}   ${EMOJI_COW} CowAgent Status${NC}"
+        echo -e "${CYAN}${BOLD}   ${EMOJI_COW} YixuAgent Status${NC}"
         echo -e "${CYAN}${BOLD}=========================================${NC}"
 
         if is_running; then
@@ -1263,7 +1263,7 @@ cmd_config() {
     # Choose language first so the rest of the flow is localized.
     select_language
     echo ""
-    echo -e "${YELLOW}${EMOJI_WRENCH} $(t "正在重新配置 CowAgent" "Reconfiguring CowAgent")...${NC}"
+    echo -e "${YELLOW}${EMOJI_WRENCH} $(t "正在重新配置 YixuAgent" "Reconfiguring YixuAgent")...${NC}"
     
     if [ -f "$(data_dir)/config.json" ]; then
         backup_file="$(data_dir)/config.json.backup.$(date +%s)"
@@ -1289,7 +1289,7 @@ cmd_config() {
 
 # Update project
 cmd_update() {
-    echo -e "${GREEN}${EMOJI_WRENCH} $(t "正在更新 CowAgent" "Updating CowAgent")...${NC}"
+    echo -e "${GREEN}${EMOJI_WRENCH} $(t "正在更新 YixuAgent" "Updating YixuAgent")...${NC}"
     cd "${BASE_DIR}"
     
     # Pull latest code first (service still running)
@@ -1341,7 +1341,7 @@ install_mode() {
     set +e
     clear
     echo -e "${CYAN}${BOLD}=========================================${NC}"
-    echo -e "${CYAN}${BOLD}   ${EMOJI_COW} CowAgent Installation${NC}"
+    echo -e "${CYAN}${BOLD}   ${EMOJI_COW} YixuAgent Installation${NC}"
     echo -e "${CYAN}${BOLD}=========================================${NC}"
     echo ""
 

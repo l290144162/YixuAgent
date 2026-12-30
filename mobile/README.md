@@ -1,6 +1,6 @@
-# CowAgent Mobile
+# YixuAgent Mobile
 
-Mobile client for CowAgent. One React Native 0.82 codebase, plus RNOH (React Native for OpenHarmony), covers iOS, Android and HarmonyOS NEXT.
+Mobile client for YixuAgent. One React Native 0.82 codebase, plus RNOH (React Native for OpenHarmony), covers iOS, Android and HarmonyOS NEXT.
 
 ## Requirements
 
@@ -60,7 +60,7 @@ src/
   config/      Default server URL, timeouts and other constants
   i18n/        zh/en copy (one messages file per area) and tr()/trf()/localizedLabel()
   protocol/    Message types shared with the server (SSE events, WS envelope)
-  api/         HTTP client, CowAgent API, SSE reader
+  api/         HTTP client, YixuAgent API, SSE reader
   realtime/    Shared WebSocket client (hello/ack/reconnect/dedup) and chat stream subscriptions
   storage/     Local key-value and credential storage
   store/       zustand stores: server/login, agents, sessions, chat, config, channels, MCP, menu
@@ -83,7 +83,7 @@ android/ ios/  Native projects
 
 ## Built-in agent
 
-The app ships the CowAgent core and runs it on-device with an embedded CPython 3.13, so it works without a separate
+The app ships the YixuAgent core and runs it on-device with an embedded CPython 3.13, so it works without a separate
 server. "Run on this phone" on the login screen starts it; remote servers stay available.
 
 - `kernel/bundle.py` copies the core sources into the app on every build; `kernel/requirements.txt` lists the
@@ -97,7 +97,7 @@ Android embeds Python through Chaquopy (64-bit ABIs only); the module is in
 `android/app/src/main/java/ai/cowagent/app/kernel/`.
 
 iOS embeds BeeWare's [Python-Apple-support](https://github.com/beeware/Python-Apple-support) build; the module is
-`ios/CowAgentMobile/CowKernel.m`. `pod install` runs `kernel/ios_prepare.py`, which downloads the pinned
+`ios/YixuAgentMobile/CowKernel.m`. `pod install` runs `kernel/ios_prepare.py`, which downloads the pinned
 `Python.xcframework` into `ios/build/cow-python` and installs the requirements for device and simulator, compiling
 packages that have no iOS wheel. The "Bundle Embedded Kernel" build phase then copies the standard library,
 packages and core sources into the app. Rerun `pod install` after changing `kernel/requirements.txt`. Python's

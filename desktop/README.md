@@ -1,6 +1,6 @@
-# CowAgent Desktop
+# YixuAgent Desktop
 
-Cross-platform desktop client for CowAgent, built with Electron + React + TypeScript.
+Cross-platform desktop client for YixuAgent, built with Electron + React + TypeScript.
 
 ## Development
 

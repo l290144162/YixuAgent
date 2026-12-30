@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="CowAgent" width="420" /></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="YixuAgent" width="420" /></p>
 
 <p align="center">
   <a href="https://github.com/zhayujie/CowAgent/releases/latest"><img src="https://img.shields.io/github/v/release/zhayujie/CowAgent?cacheSeconds=3600" alt="Latest release"></a>
@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FCowAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FYixuAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </p>
 
 <p align="center">
   [English] | [<a href="docs/zh/README.md">中文</a>] | [<a href="docs/zh/README-Hant.md">繁體中文</a>] | [<a href="docs/ja/README.md">日本語</a>]
 </p>
 
-**CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.
+**YixuAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes tasks proactively with tools, skills and MCP, and builds up memory and knowledge through long-term memory, a knowledge base and self-evolution. Your data is stored locally and synced across devices. It's also an open, extensible Agent Harness.
 
-CowAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.
+YixuAgent is multi-model, multi-channel and multi-agent, lightweight and built to extend. Plug in any major LLM provider, keep it online 24/7, and reach it from the web, desktop and mobile apps, and all major IM platforms.
 
 <p align="center">
   <a href="https://cowagent.ai/?utm_source=github">🌐 Website</a> &nbsp;·&nbsp;
@@ -64,9 +64,9 @@ CowAgent is multi-model, multi-channel and multi-agent, lightweight and built to
 
 ## 🏗️ Architecture
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/en/architecture.jpg" alt="CowAgent Architecture" width="750"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/en/architecture.jpg" alt="YixuAgent Architecture" width="750"/>
 
-CowAgent is a complete **Agent Harness**: messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel. Every layer is decoupled and independently extensible.
+YixuAgent is a complete **Agent Harness**: messages flow in through **Channels**; the **Agent Core** plans and reasons over memory, knowledge, and the available tools and skills; **Models** generate the response, which is sent back through the originating channel. Every layer is decoupled and independently extensible.
 
 Read more in [Architecture](https://docs.cowagent.ai/intro/architecture).
 
@@ -74,7 +74,7 @@ Read more in [Architecture](https://docs.cowagent.ai/intro/architecture).
 
 ## 🚀 Quick Start
 
-CowAgent can be used through a source install, the desktop client, the mobile app, or CowAgent Cloud. See [Choose How to Use](https://docs.cowagent.ai/guide) to compare them.
+YixuAgent can be used through a source install, the desktop client, the mobile app, or YixuAgent Cloud. See [Choose How to Use](https://docs.cowagent.ai/guide) to compare them.
 
 ### Source Install
 
@@ -118,15 +118,15 @@ cow pair                           # generate a pairing code to connect a phone 
 
 ### Desktop Client
 
-💻 **[Download the CowAgent Desktop client](https://cowagent.ai/download/)** (macOS / Windows). The backend is bundled, so it is ready to use out of the box. See [Desktop Client](https://docs.cowagent.ai/guide/desktop).
+💻 **[Download the YixuAgent Desktop client](https://cowagent.ai/download/)** (macOS / Windows). The backend is bundled, so it is ready to use out of the box. See [Desktop Client](https://docs.cowagent.ai/guide/desktop).
 
 ### Mobile App
 
-📱 **[Download the CowAgent app](https://cowagent.ai/download/#mobile)** (iOS / Android / HarmonyOS, public beta) to run the Agent on your phone, or scan a code to connect to CowAgent on a computer or server. See [Mobile App](https://docs.cowagent.ai/guide/mobile).
+📱 **[Download the YixuAgent app](https://cowagent.ai/download/#mobile)** (iOS / Android / HarmonyOS, public beta) to run the Agent on your phone, or scan a code to connect to YixuAgent on a computer or server. See [Mobile App](https://docs.cowagent.ai/guide/mobile).
 
-### CowAgent Cloud
+### YixuAgent Cloud
 
-☁️ Prefer not to deploy? **[Open the cloud console](https://cloud.cowagent.ai/?utm_source=github)** to create a dedicated instance with built-in models, online 24/7. See [CowAgent Cloud](https://docs.cowagent.ai/guide/cloud).
+☁️ Prefer not to deploy? **[Open the cloud console](https://cloud.cowagent.ai/?utm_source=github)** to create a dedicated instance with built-in models, online 24/7. See [YixuAgent Cloud](https://docs.cowagent.ai/guide/cloud).
 
 <br/>
 
@@ -134,7 +134,7 @@ cow pair                           # generate a pairing code to connect a phone 
 
 Create a team of Agents, each with its own memory, capabilities, knowledge, and workspace. Each can focus on its own domain, or collaborate within a shared conversation to tackle complex tasks together. Multi-Agent teams are available on the Web, the desktop client, and IM channel integrations.
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/agent-team-overview.png" alt="CowAgent Multi-Agent Team" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/agent-team-overview.png" alt="YixuAgent Multi-Agent Team" width="800"/>
 
 > See [Agent Team](https://docs.cowagent.ai/multi-agent/team) for details.
 
@@ -142,7 +142,7 @@ Create a team of Agents, each with its own memory, capabilities, knowledge, and 
 
 ## 🤖 Models
 
-CowAgent supports all mainstream LLM providers. **Chat, vision, image generation, ASR/TTS, and embeddings** can each be routed to a different vendor. Providers are configured directly in the Web console — no manual file editing required.
+YixuAgent supports all mainstream LLM providers. **Chat, vision, image generation, ASR/TTS, and embeddings** can each be routed to a different vendor. Providers are configured directly in the Web console — no manual file editing required.
 
 | Provider | Featured Models | Chat | Vision | Image Gen | ASR | TTS | Embedding |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -157,13 +157,13 @@ CowAgent supports all mainstream LLM providers. **Chat, vision, image generation
 | [Doubao](https://docs.cowagent.ai/models/doubao) | doubao-seed-2.1 series | ✅ | ✅ | ✅ | | | ✅ |
 | [ERNIE](https://docs.cowagent.ai/models/qianfan) | ernie-5.1 | ✅ | ✅ | | | | |
 | [MiMo](https://docs.cowagent.ai/models/mimo) | mimo-v2.6-pro / flash | ✅ | ✅ | | ✅ | ✅ | |
-| [CowAgent](https://docs.cowagent.ai/models/cowagent) | GPT / Claude / Gemini and more with one key | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [YixuAgent](https://docs.cowagent.ai/models/cowagent) | GPT / Claude / Gemini and more with one key | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [LinkAI](https://docs.cowagent.ai/models/linkai) | Models via the LinkAI platform | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [Custom](https://docs.cowagent.ai/models/custom) | Local models / third-party proxy | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 > For details on each provider, see the [Models overview](https://docs.cowagent.ai/models/index).
 
-> Prefer one key? The [CowAgent model service](https://docs.cowagent.ai/models/cowagent) covers chat, vision, image generation, speech, embeddings and web search.
+> Prefer one key? The [YixuAgent model service](https://docs.cowagent.ai/models/cowagent) covers chat, vision, image generation, speech, embeddings and web search.
 
 <br/>
 
@@ -188,7 +188,7 @@ A single Agent instance can serve multiple channels in parallel. Most channels c
 
 > See the [Channels overview](https://docs.cowagent.ai/channels/index) for setup details.
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/web-console-chat.png" alt="CowAgent Web Console" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/en/web-console-chat.png" alt="YixuAgent Web Console" width="800"/>
 
 *The Web console is the default channel and the unified entry point to configure models, channels, skills, memory, and more.*
 
@@ -249,7 +249,7 @@ Learn more: [Skills overview](https://docs.cowagent.ai/skills/index) · [Creatin
 
 > **2026.12.16:** [v2.3.1](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) — Background tasks with approvals, computer and phone automation, data version history and cross-device sync, external agents, channel guest management, tool, model and security improvements.
 
-> **2026.11.25:** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — Mobile app (iOS / Android / HarmonyOS, public beta), device management and multi-device connections, the CowAgent model service and Codex subscription access, tool, channel and security improvements.
+> **2026.11.25:** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — Mobile app (iOS / Android / HarmonyOS, public beta), device management and multi-device connections, the YixuAgent model service and Codex subscription access, tool, channel and security improvements.
 
 > **2026.10.30:** [v2.2.2](https://github.com/zhayujie/CowAgent/releases/tag/2.2.2) — Standalone guest pages and embeddable chat windows, custom themes, native multimodal input for the main model, new models, tool, channel and security improvements.
 
@@ -295,7 +295,7 @@ You can also [file an issue](https://github.com/zhayujie/CowAgent/issues) on Git
 
 ## 🔗 Related Projects
 
-- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — open skill marketplace for AI Agents; works with CowAgent, OpenClaw, Claude Code, and more
+- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — open skill marketplace for AI Agents; works with YixuAgent, OpenClaw, Claude Code, and more
 - **[bot-on-anything](https://github.com/zhayujie/bot-on-anything)** — lightweight LLM application framework with integrations for Slack, Telegram, Discord, Gmail, and more
 - **[AgentMesh](https://github.com/MinimalFuture/AgentMesh)** — open-source multi-agent framework for solving complex problems through team collaboration
 
@@ -303,10 +303,10 @@ You can also [file an issue](https://github.com/zhayujie/CowAgent/issues) on Git
 
 ## 🏢 Enterprise Services
 
-[**LinkAI**](https://link-ai.tech/?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise) is an all-in-one AI Agent platform for enterprises, offering team hosting and extensions for CowAgent:
+[**LinkAI**](https://link-ai.tech/?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise) is an all-in-one AI Agent platform for enterprises, offering team hosting and extensions for YixuAgent:
 
-- **🚀 Enterprise hosting** — create and manage [Agent assistants](https://link-ai.tech/cowagent/create?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise) for your team, no servers to run
-- **🧠 Agent infrastructure** — unified access to LLMs, knowledge bases, databases, skills, and workflows; plug-and-play building blocks that extend what CowAgent can do
+- **🚀 Enterprise hosting** — create and manage [Agent assistants](https://link-ai.tech/cowagent/create?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise) for your team, no servers to run
+- **🧠 Agent infrastructure** — unified access to LLMs, knowledge bases, databases, skills, and workflows; plug-and-play building blocks that extend what YixuAgent can do
 - **🏢 Team & enterprise features** — workspaces, role-based access, audit logs, and private deployment for production use cases
 
 For enterprise inquiries: sales@simple-future.tech or [scan the QR code](https://cdn.link-ai.tech/contact/customer-support.png) to reach our team on WeChat.
@@ -329,10 +329,10 @@ All kinds of contributions are welcome — new features, bug fixes, performance 
 
 1. This project is licensed under the [MIT License](LICENSE) and is intended for technical research and learning. You are responsible for complying with applicable laws and regulations in your jurisdiction; the maintainers assume no liability for any consequences arising from use of this project.
 2. **Cost & safety:** Agent mode consumes substantially more tokens than regular chat — pick models that balance quality and cost. The Agent has access to your local operating system, so only deploy it in trusted environments.
-3. CowAgent is a pure open-source project and does not participate in, authorize, or issue any cryptocurrency.
+3. YixuAgent is a pure open-source project and does not participate in, authorize, or issue any cryptocurrency.
 
 <br/>
 
 ## 📌 Project Renaming Notice
 
-This project was previously named `chatgpt-on-wechat` and is now officially **CowAgent**. The old GitHub URL redirects automatically; existing users may optionally run `git remote set-url origin https://github.com/zhayujie/CowAgent.git` to update the local remote.
+This project was previously named `chatgpt-on-wechat` and is now officially **YixuAgent**. The old GitHub URL redirects automatically; existing users may optionally run `git remote set-url origin https://github.com/zhayujie/CowAgent.git` to update the local remote.

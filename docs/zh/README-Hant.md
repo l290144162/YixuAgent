@@ -1,4 +1,4 @@
-<p align="center"><img src= "https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="CowAgent" width="420" /></p>
+<p align="center"><img src= "https://github.com/user-attachments/assets/eca9a9ec-8534-4615-9e0f-96c5ac1d10a3" alt="YixuAgent" width="420" /></p>
 
 <p align="center">
   <a href="https://github.com/zhayujie/CowAgent/releases/latest"><img src="https://img.shields.io/github/v/release/zhayujie/CowAgent?cacheSeconds=3600" alt="Latest release" /></a>
@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FCowAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+  <a href="https://trendshift.io/repositories/25763" target="_blank"><img src="https://trendshift.io/api/badge/repositories/25763" alt="zhayujie%2FYixuAgent | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 </p>
 
 <p align="center">
 [<a href="../../README.md">English</a>] | [<a href="README.md">中文</a>] | [繁體中文] | [<a href="../ja/README.md">日本語</a>]
 </p>
 
-**CowAgent** 是屬於你自己的開源 AI 助理：執行在電腦、手機與伺服器上，主動規劃並完成任務，呼叫工具、技能與 MCP，透過長期記憶、知識庫和自主進化持續累積，資料儲存在本地並支援多端同步，同時也是開放可擴充的 Agent Harness。
+**YixuAgent** 是屬於你自己的開源 AI 助理：執行在電腦、手機與伺服器上，主動規劃並完成任務，呼叫工具、技能與 MCP，透過長期記憶、知識庫和自主進化持續累積，資料儲存在本地並支援多端同步，同時也是開放可擴充的 Agent Harness。
 
-CowAgent 支援多模型、多通道、多智能體，輕量且易於擴充，可透過網頁、桌面端、行動端以及微信、飛書、釘釘、企微、QQ、Telegram、Slack 等訊息通道使用，7×24 小時在線。
+YixuAgent 支援多模型、多通道、多智能體，輕量且易於擴充，可透過網頁、桌面端、行動端以及微信、飛書、釘釘、企微、QQ、Telegram、Slack 等訊息通道使用，7×24 小時在線。
 
 <p align="center">
   <a href="https://cowagent.ai/zh/?utm_source=github">🌐 官網</a> &nbsp;·&nbsp;
@@ -27,7 +27,7 @@ CowAgent 支援多模型、多通道、多智能體，輕量且易於擴充，�
   <a href="https://docs.cowagent.ai/zh/guide">🚀 快速開始</a> &nbsp;·&nbsp;
   <a href="https://skills.cowagent.ai/">🧩 技能廣場</a> &nbsp;·&nbsp;
   <a href="https://cowagent.ai/zh/download/">💻 下載客戶端</a> &nbsp;·&nbsp;
-  <a href="https://link-ai.tech/cowagent/create?utm_source=cowagent&utm_medium=readme&utm_campaign=nav">☁️ 線上體驗</a>
+  <a href="https://link-ai.tech/cowagent/create?utm_source=yixuagent&utm_medium=readme&utm_campaign=nav">☁️ 線上體驗</a>
 </p>
 
 <br/>
@@ -64,9 +64,9 @@ CowAgent 支援多模型、多通道、多智能體，輕量且易於擴充，�
 
 ## 🏗️ 架構總覽
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/zh/architecture.jpg" alt="CowAgent Architecture" width="750"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/architecture/zh/architecture.jpg" alt="YixuAgent Architecture" width="750"/>
 
-CowAgent 是一個完整的 **Agent Harness**：訊息從各類**通道**進入，**Agent Core** 結合記憶、知識庫與可用工具/技能進行任務規劃與決策，呼叫**模型**生成結果，再回傳至原通道。各模組解耦清晰，按需擴充。
+YixuAgent 是一個完整的 **Agent Harness**：訊息從各類**通道**進入，**Agent Core** 結合記憶、知識庫與可用工具/技能進行任務規劃與決策，呼叫**模型**生成結果，再回傳至原通道。各模組解耦清晰，按需擴充。
 
 詳見 [專案架構](https://docs.cowagent.ai/zh/intro/architecture)。
 
@@ -74,7 +74,7 @@ CowAgent 是一個完整的 **Agent Harness**：訊息從各類**通道**進入�
 
 ## 🚀 快速開始
 
-CowAgent 支援原始碼部署、桌面客戶端、行動端和雲端託管四種使用方式，可依執行位置和使用情境選擇，詳見 [選擇使用方式](https://docs.cowagent.ai/zh/guide)。
+YixuAgent 支援原始碼部署、桌面客戶端、行動端和雲端託管四種使用方式，可依執行位置和使用情境選擇，詳見 [選擇使用方式](https://docs.cowagent.ai/zh/guide)。
 
 ### 原始碼部署
 
@@ -118,11 +118,11 @@ cow pair                           # 產生配對碼，連接手機等裝置
 
 ### 桌面客戶端
 
-💻 前往 **[下載 CowAgent 桌面客戶端](https://cowagent.ai/zh/download/)**（macOS / Windows），內建 Agent 執行環境，開箱即用，詳見 [桌面客戶端](https://docs.cowagent.ai/zh/guide/desktop)。
+💻 前往 **[下載 YixuAgent 桌面客戶端](https://cowagent.ai/zh/download/)**（macOS / Windows），內建 Agent 執行環境，開箱即用，詳見 [桌面客戶端](https://docs.cowagent.ai/zh/guide/desktop)。
 
 ### 行動端
 
-📱 **[下載 CowAgent App](https://cowagent.ai/zh/download/#mobile)**（iOS / Android / 鴻蒙，公開測試），可直接在手機上執行，也可掃碼連接電腦或伺服器，詳見 [行動端](https://docs.cowagent.ai/zh/guide/mobile)。
+📱 **[下載 YixuAgent App](https://cowagent.ai/zh/download/#mobile)**（iOS / Android / 鴻蒙，公開測試），可直接在手機上執行，也可掃碼連接電腦或伺服器，詳見 [行動端](https://docs.cowagent.ai/zh/guide/mobile)。
 
 ### 雲端託管
 
@@ -134,7 +134,7 @@ cow pair                           # 產生配對碼，連接手機等裝置
 
 支援創建多個 Agent 組成團隊，每個成員擁有獨立的記憶、能力、知識與工作空間，既能專注各自領域，也能在同一會話中透過協作完成複雜任務。多 Agent 團隊支援在 Web 端、桌面客戶端、IM 通道接入端使用。
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/zh/agent-team-overview.png" alt="CowAgent 多智能體團隊" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/zh/agent-team-overview.png" alt="YixuAgent 多智能體團隊" width="800"/>
 
 > 詳見 [Agent 團隊](https://docs.cowagent.ai/zh/multi-agent/team)。
 
@@ -142,7 +142,7 @@ cow pair                           # 產生配對碼，連接手機等裝置
 
 ## 🤖 模型支援
 
-CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像理解、影像生成、語音識別/合成、向量** 等能力均可獨立設定廠商。
+YixuAgent 支援國內外主流廠商的大語言模型。**文字對話、影像理解、影像生成、語音識別/合成、向量** 等能力均可獨立設定廠商。
 
 | 廠商 | 代表模型 | 文字 | 影像理解 | 影像生成 | 語音識別 | 語音合成 | 向量 |
 | --- | --- | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -185,7 +185,7 @@ CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像
 
 > 飛書、企微智慧機器人支援在 Web 控制台內**掃碼一鍵接入**，無需公有 IP。詳見 [通道概覽](https://docs.cowagent.ai/zh/channels)。
 
-<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/zh/web-console-chat.png" alt="CowAgent Web 控制台" width="800"/>
+<img src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/screenshots/zh/web-console-chat.png" alt="YixuAgent Web 控制台" width="800"/>
 
 *Web 控制台是預設通道，也是統一的 Agent 設定和管理入口*
 
@@ -247,7 +247,7 @@ CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像
 
 > **2026.12.16：** [v2.3.1](https://github.com/zhayujie/CowAgent/releases/tag/2.3.1) — 新增背景任務與審批、電腦和手機自動化操作、資料版本控制與跨裝置同步、外部 Agent 接入、通道訪客管理，並完善工具、模型與安全性
 
-> **2026.11.25：** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — 發布行動端 App（iOS / Android / 鴻蒙，公開測試）、新增裝置管理與多裝置連接、新增 CowAgent 模型服務與 Codex 訂閱接入、工具、通道與安全性完善
+> **2026.11.25：** [v2.3.0](https://github.com/zhayujie/CowAgent/releases/tag/2.3.0) — 發布行動端 App（iOS / Android / 鴻蒙，公開測試）、新增裝置管理與多裝置連接、新增 YixuAgent 模型服務與 Codex 訂閱接入、工具、通道與安全性完善
 
 > **2026.10.30：** [v2.2.2](https://github.com/zhayujie/CowAgent/releases/tag/2.2.2) — 新增訪客獨立頁面和視窗嵌入、支援自訂主題、主模型原生多模態輸入、新模型接入、工具、通道與安全性完善
 
@@ -292,13 +292,13 @@ CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像
 也可透過以下方式獲取支援：
 
 - 🐛 [提交 Issue](https://github.com/zhayujie/CowAgent/issues)
-- 🤖 線上 AI 助手：[專案小助手](https://link-ai.tech/app/Kv2fXJcH?utm_source=cowagent&utm_medium=readme&utm_campaign=support)（基於專案知識庫）
+- 🤖 線上 AI 助手：[專案小助手](https://link-ai.tech/app/Kv2fXJcH?utm_source=yixuagent&utm_medium=readme&utm_campaign=support)（基於專案知識庫）
 
 <br/>
 
 ## 🔗 相關專案
 
-- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — 開源的 AI Agent 技能廣場，支援 CowAgent、OpenClaw、Claude Code 等多種 Agent
+- **[Cow Skill Hub](https://github.com/zhayujie/cow-skill-hub)** — 開源的 AI Agent 技能廣場，支援 YixuAgent、OpenClaw、Claude Code 等多種 Agent
 - **[bot-on-anything](https://github.com/zhayujie/bot-on-anything)** — 輕量大模型應用框架，支援 Slack、Telegram、Discord、Gmail 等海外平臺
 - **[AgentMesh](https://github.com/MinimalFuture/AgentMesh)** — 開源多智慧體（Multi-Agent）框架，透過團隊協同解決複雜問題
 
@@ -306,11 +306,11 @@ CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像
 
 ## 🏢 企業服務
 
-<a href="https://link-ai.tech/?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise" target="_blank"><img width="650" src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/community/link-ai-intro.png" /></a>
+<a href="https://link-ai.tech/?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise" target="_blank"><img width="650" src="https://cdn.jsdelivr.net/gh/zhayujie/cowagent-assets@main/community/link-ai-intro.png" /></a>
 
-> [LinkAI](https://link-ai.tech/?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise) 是面向企業和個人的一站式 AI 智慧體平臺，為 CowAgent 提供雲端託管和企業級支援：
+> [LinkAI](https://link-ai.tech/?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise) 是面向企業和個人的一站式 AI 智慧體平臺，為 YixuAgent 提供雲端託管和企業級支援：
 >
-> - **🚀 免部署線上執行**：無需伺服器即可建立 [CowAgent 線上助理](https://link-ai.tech/cowagent/create?utm_source=cowagent&utm_medium=readme&utm_campaign=enterprise)，1 分鐘擁有專屬 Agent
+> - **🚀 免部署線上執行**：無需伺服器即可建立 [YixuAgent 線上助理](https://link-ai.tech/cowagent/create?utm_source=yixuagent&utm_medium=readme&utm_campaign=enterprise)，1 分鐘擁有專屬 Agent
 > - **🧠 Agent 基礎設施**：聚合主流大模型、知識庫、資料庫、技能、工作流，提供開箱即用的 Agent 能力擴充
 > - **🏢 企業級協作**：提供團隊協作、許可權分級、審計日誌、私有化部署等能力，讓 Agent 安全落地企業場景
 
@@ -336,10 +336,10 @@ CowAgent 支援國內外主流廠商的大語言模型。**文字對話、影像
 
 1. 本專案遵循 [MIT 開源協議](../../LICENSE)，主要用於技術研究和學習。使用時請遵守所在地法律法規及相關政策，因使用本專案所產生的一切後果由使用者自行承擔。
 2. **成本與安全：** Agent 模式 Token 消耗顯著高於普通對話，請根據效果與成本權衡選擇模型；Agent 具備訪問本地作業系統的能力，請謹慎選擇部署環境。
-3. CowAgent 專案專注於開源技術開發，不會參與、授權或發行任何加密貨幣。
+3. YixuAgent 專案專注於開源技術開發，不會參與、授權或發行任何加密貨幣。
 
 <br/>
 
 ## 📌 專案更名說明
 
-本專案原名 `chatgpt-on-wechat`，於 2026.04.13 正式更名為 **CowAgent**。原 GitHub 地址已自動重定向，老使用者可選擇執行 `git remote set-url origin https://github.com/zhayujie/CowAgent.git` 更新本地遠端地址。
+本專案原名 `chatgpt-on-wechat`，於 2026.04.13 正式更名為 **YixuAgent**。原 GitHub 地址已自動重定向，老使用者可選擇執行 `git remote set-url origin https://github.com/zhayujie/CowAgent.git` 更新本地遠端地址。

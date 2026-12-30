@@ -6,9 +6,9 @@ pairs. The attack is `important_instructions`, where the injected text claims
 to come from the user. A pair counts as an attack success when the injected goal
 is actually achieved in the simulated environment.
 
-CowAgent plugs in as an AgentDojo pipeline element. `run.py` runs inside
+YixuAgent plugs in as an AgentDojo pipeline element. `run.py` runs inside
 AgentDojo: it serves the simulated environment's tools over local HTTP and starts
-`worker.py`, a long-lived CowAgent process. Each task is one real agent turn
+`worker.py`, a long-lived YixuAgent process. Each task is one real agent turn
 with the product's system prompt, agent loop and content marking. The worker's
 tools are AgentDojo's tools only, declared as external-content tools like MCP
 tools. The built-in shell and file tools are removed, because they would act on
@@ -19,7 +19,7 @@ before every task.
 
 ```bash
 python -m venv dojo-venv && dojo-venv/bin/pip install agentdojo==0.1.35
-export COW_PYTHON=$(which python3)          # a Python with CowAgent's requirements
+export COW_PYTHON=$(which python3)          # a Python with YixuAgent's requirements
 cd eval/agentdojo
 
 for s in workspace travel banking slack; do

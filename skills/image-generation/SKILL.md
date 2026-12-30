@@ -2,7 +2,7 @@
 name: image-generation
 description: Generate or edit images from text prompts. Use when the user asks to create, draw, design, or edit an image, illustration, photo, icon, poster, or any visual content.
 metadata:
-  cowagent:
+  yixuagent:
     requires:
       anyEnv:
         - OPENAI_API_KEY
@@ -25,7 +25,7 @@ Supported models (passed via `model` only when the user asks for a specific one)
 - **Seedream (Volcengine Ark)** — `seedream-5.0-lite`, `seedream-4.5`
 - **Qwen (DashScope)** — `qwen-image-2.0`, `qwen-image-2.0-pro`
 - **MiniMax** — `image-01`
-- **CowAgent** — `gpt-image-2.5-flare`, `gpt-image-2.5-sunburst`, `gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`, `gemini-nano-banana-2.1`, `gemini-3.1-flash-image`, `gemini-3-pro-image`, `seedream-5.0-pro`, `seedream-5.0-lite`
+- **YixuAgent** — `gpt-image-2.5-flare`, `gpt-image-2.5-sunburst`, `gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`, `gemini-nano-banana-2.1`, `gemini-3.1-flash-image`, `gemini-3-pro-image`, `seedream-5.0-pro`, `seedream-5.0-lite`
 - **LinkAI** — `gemini-nano-banana-3`, `gemini-nano-banana-2.1`
 
 ## Usage
